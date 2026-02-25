@@ -1,0 +1,10 @@
+node_modules
+dist
+.vercel
+.env
+.env.*
+npm-debug.log*
+pnpm-lock.yaml
+yarn.lock
+*.log
+
